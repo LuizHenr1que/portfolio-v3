@@ -8,12 +8,12 @@ import { links } from "./site";
 export const ui = {
   meta: {
     title: {
-      pt: "Luiz Henrique | Desenvolvedor Full Stack & Mobile",
-      en: "Luiz Henrique | Full Stack & Mobile Developer",
+      pt: "Luiz Henrique | Engenheiro de Software",
+      en: "Luiz Henrique | Software Engineer",
     },
     description: {
-      pt: "Desenvolvedor Full Stack & Mobile | React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel | Sistemas de pagamento em produção | Redis, PostgreSQL/PostGIS, Kotlin/Android",
-      en: "Full Stack & Mobile Developer | React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel | Payment systems in production | Redis, PostgreSQL/PostGIS, Kotlin/Android",
+      pt: "Engenheiro de Software | Full Stack & Mobile | React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel | Sistemas de pagamento em produção | IA aplicada: agentes e automações",
+      en: "Software Engineer | Full Stack & Mobile | React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel | Payment systems in production | Applied AI: agents and automations",
     },
   },
   nav: [
@@ -24,14 +24,14 @@ export const ui = {
   ],
   hero: {
     eyebrow: {
-      pt: "Desenvolvedor Full Stack & Mobile · Rio de Janeiro",
-      en: "Full Stack & Mobile Developer · Rio de Janeiro",
+      pt: "Engenheiro de Software · Full Stack & Mobile · Rio de Janeiro",
+      en: "Software Engineer · Full Stack & Mobile · Rio de Janeiro",
     },
     title: { pt: "Eu construo sistemas e apps", en: "I build systems and apps" },
     titleEm: { pt: "que já estão em produção.", en: "that are already in production." },
     lede: {
-      pt: "Desenvolvedor Full Stack & Mobile na Vértice Softwares (2023–atual). React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel e Python. Entre os produtos em produção está a PagPegue, sistema de pagamento usado por 2 estabelecimentos, que já gerou mais de R$ 15.000 e foi elogiado pela velocidade.",
-      en: "Full Stack & Mobile Developer at Vértice Softwares (2023–present). React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel, and Python. Among the products in production is PagPegue, a payment system used by 2 establishments, which has already generated over R$ 15,000 and has been praised for its speed.",
+      pt: "Engenheiro de Software Full Stack & Mobile. Na Vértice Softwares (2023–atual), atuo como Desenvolvedor Full Stack & Mobile. React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel e Python. Entre os produtos em produção está a PagPegue, sistema de pagamento usado por 2 estabelecimentos, que já gerou mais de R$ 15.000 e foi elogiado pela velocidade.",
+      en: "Full Stack & Mobile Software Engineer. At Vértice Softwares (2023–present), I work as a Full Stack & Mobile Developer. React, TypeScript, React Native, Node.js/NestJS, PHP/Laravel, and Python. Among the products in production is PagPegue, a payment system used by 2 establishments, which has already generated over R$ 15,000 and has been praised for its speed.",
     },
     primary: { pt: "Ver o trabalho", en: "See the work" },
     secondary: { pt: "Currículo", en: "Resume" },

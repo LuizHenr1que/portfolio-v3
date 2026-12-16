@@ -15,8 +15,8 @@ export const links = {
 
 export function resumeUrl(lang = 'pt') {
   const fileName = lang === 'en' 
-    ? 'Resume_Luiz_Henrique_EN_v3.pdf'
-    : 'Curriculo_Luiz_Henrique_v3.pdf';
+    ? 'Resume_Luiz_Henrique_EN_v4.pdf'
+    : 'Curriculo_Luiz_Henrique_v4.pdf';
   return `${import.meta.env.BASE_URL}assets/${fileName}`;
 }
 
